@@ -228,12 +228,12 @@ window.I18N = {
     "fr": "Des bijoux faits pour <em class=\"gold-text\">toujours.</em>"
   },
   "col.note": {
-    "en": "Stainless steel, genuine stones, and ASTM F-136 titanium, all hand-selected. Prices in CAD.",
-    "fr": "Acier inoxydable, pierres véritables et titane ASTM F-136, tous sélectionnés à la main. Prix en dollars canadiens."
+    "en": "ASTM F-136 titanium and genuine stones, all hand-selected.",
+    "fr": "Titane ASTM F-136 et pierres véritables, tous sélectionnés à la main."
   },
   "card1.tag": {
-    "en": "Stainless Steel",
-    "fr": "Acier inoxydable"
+    "en": "Titanium",
+    "fr": "Titane"
   },
   "card1.name": {
     "en": "The Eternal Hoop",
@@ -244,8 +244,8 @@ window.I18N = {
     "fr": "Sans soudure, d’une légèreté absolue, au poli miroir."
   },
   "card2.tag": {
-    "en": "Stainless Steel · Crystal",
-    "fr": "Acier inoxydable · Cristal"
+    "en": "Titanium · Crystal",
+    "fr": "Titane · Cristal"
   },
   "card2.name": {
     "en": "Flora Cluster",
@@ -256,8 +256,8 @@ window.I18N = {
     "fr": "Un embout à dos plat pour hélix, flat ou conque."
   },
   "card3.tag": {
-    "en": "Stainless Steel · Crystal",
-    "fr": "Acier inoxydable · Cristal"
+    "en": "Titanium · Crystal",
+    "fr": "Titane · Cristal"
   },
   "card3.name": {
     "en": "Halo Clicker",
