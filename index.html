@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Armand Piercing — Atelier of Fine Body Jewelry</title>
+  <meta name="claude:search" content="A black and gold landing page for a luxury piercing studio. Visitors explore an interactive ear map of piercing placements, a services price menu, a jewelry collection, a FAQ and a booking form. Elegant serif type, gold shimmer and dark atelier styling, like a fine jewelry boutique site." />
+  <meta name="description" content="Armand Piercing — a luxury piercing atelier. Implant-grade titanium, solid gold jewelry, and precise, sterile needle piercing." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <meta property="og:image" content="assets/logo.jpg" />
+  <link rel="preload" as="image" href="assets/logo.webp" type="image/webp" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HealthAndBeautyBusiness",
+  "name": "Armand Piercing",
+  "slogan": "L’Art du Piercing — Style, Précision, Élégance",
+  "telephone": "+1-579-366-1728",
+  "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday"], "opens": "09:30", "closes": "19:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Thursday", "Friday", "Saturday"], "opens": "09:30", "closes": "19:30"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "11:00", "closes": "18:00"}],
+  "sameAs": ["https://www.instagram.com/armandpiercing", "https://www.tiktok.com/@armandpiercing"],
+  "priceRange": "$$",
+  "currenciesAccepted": "CAD",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1582, rue Royale",
+    "addressLocality": "Trois-Rivières",
+    "addressRegion": "QC",
+    "addressCountry": "CA"
+  },
+  "image": "assets/logo.jpg"
+}
+  </script>
+</head>
+<body>
+  <!-- Shared SVG gradients -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#f7e7b4" />
+        <stop offset="35%" stop-color="#d4af37" />
+        <stop offset="65%" stop-color="#a67c1e" />
+        <stop offset="100%" stop-color="#f2d98a" />
+      </linearGradient>
+      <radialGradient id="gem" cx="40%" cy="35%" r="70%">
+        <stop offset="0%" stop-color="#ffffff" />
+        <stop offset="40%" stop-color="#fbeec1" />
+        <stop offset="100%" stop-color="#b8892a" />
+      </radialGradient>
+    </defs>
+  </svg>
+
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"></div>
+
+  <!-- ========== NAV ========== -->
+  <header class="nav" id="nav">
+    <span class="nav__progress" aria-hidden="true"></span>
+    <a href="#top" class="brand" aria-label="Armand Piercing home" data-i18n-aria-label="a.home">
+      <span class="brand__mark"><picture><source srcset="assets/logo-sm.webp" type="image/webp" /><img src="assets/logo-sm.png" alt="" width="180" height="120" /></picture></span>
+    </a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#atelier">Atelier</a>
+      <a href="#map" data-i18n="nav.placements">Placements</a>
+      <a href="#services">Services</a>
+      <a href="#collection" data-i18n="nav.jewelry">Jewelry</a>
+      <a href="#gallery" data-i18n="nav.gallery">Gallery</a>
+      <a href="#aftercare" data-i18n="nav.aftercare">Aftercare</a>
+      <a href="#book" class="btn btn--ghost btn--sm" data-i18n="nav.book">Book a Visit</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language / Langue">
+      <button type="button" data-lang="en" aria-pressed="true" lang="en">EN</button>
+      <button type="button" data-lang="fr" aria-pressed="false" lang="fr">FR</button>
+      <span class="lang__thumb" aria-hidden="true"></span>
+    </div>
+    <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <main id="top">
+    <!-- ========== HERO ========== -->
+    <section class="hero">
+      <div class="hero__lines" aria-hidden="true">
+        <span></span><span></span><span></span><span></span>
+      </div>
+
+      <div class="hero__copy">
+        <p class="eyebrow reveal" data-i18n="hero.eyebrow">L’Art du Piercing · Fine Body Jewelry</p>
+        <h1 class="hero__title">
+          <span class="line reveal" data-i18n="hero.l1">Adorn the</span>
+          <span class="line reveal" data-i18n="hero.l2"><em class="gold-text">body</em>, honor</span>
+          <span class="line reveal" data-i18n="hero.l3">the <em class="gold-text">craft.</em></span>
+        </h1>
+        <p class="hero__lead reveal" data-i18n="hero.lead">A private piercing atelier where precision meets ornament. Every placement is studied, every piece is solid gold or implant-grade titanium, and every visit is unhurried.</p>
+        <div class="hero__cta reveal">
+          <a href="#book" class="btn btn--gold" data-i18n="hero.cta">Reserve Your Appointment</a>
+          <a href="#collection" class="link-arrow" data-i18n="hero.explore">Explore the collection <span>→</span></a>
+        </div>
+      </div>
+
+      <div class="hero__art">
+        <div class="orbit" aria-hidden="true">
+          <span class="sparkle s1"></span><span class="sparkle s2"></span><span class="sparkle s3"></span><span class="sparkle s4"></span>
+        </div>
+        <figure class="crest">
+          <picture>
+            <source srcset="assets/logo.webp" type="image/webp" />
+            <img src="assets/logo.jpg" width="1536" height="1024" fetchpriority="high" alt="Armand Piercing logo: a jeweled gold crown above the words Armand Piercing, L’Art du Piercing — Style, Précision, Élégance" data-i18n-alt="a.logo" />
+          </picture>
+          <span class="crest__shine" aria-hidden="true"></span>
+        </figure>
+      </div>
+
+      <a href="#atelier" class="scroll-cue" aria-label="Scroll down" data-i18n-aria-label="a.scroll" data-i18n="hero.scroll"><span></span>Scroll</a>
+    </section>
+
+    <!-- ========== MARQUEE ========== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span data-i18n="mq.ti">Implant-Grade Titanium</span><i>✦</i>
+        <span data-i18n="mq.gold">Solid 14k &amp; 18k Gold</span><i>✦</i>
+        <span data-i18n="mq.needles">Single-Use Sterile Needles</span><i>✦</i>
+        <span data-i18n="mq.styling">Curated Ear Styling</span><i>✦</i>
+        <span data-i18n="mq.private">Private Appointments</span><i>✦</i>
+        <span>Style · Précision · Élégance</span><i>✦</i>
+        <span data-i18n="mq.ti">Implant-Grade Titanium</span><i>✦</i>
+        <span data-i18n="mq.gold">Solid 14k &amp; 18k Gold</span><i>✦</i>
+        <span data-i18n="mq.needles">Single-Use Sterile Needles</span><i>✦</i>
+        <span data-i18n="mq.styling">Curated Ear Styling</span><i>✦</i>
+        <span data-i18n="mq.private">Private Appointments</span><i>✦</i>
+        <span>Style · Précision · Élégance</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ========== ATELIER ========== -->
+    <section class="section atelier" id="atelier">
+      <div class="section__index" data-i18n="atelier.index">01 — The Atelier</div>
+      <div class="atelier__grid">
+        <div class="atelier__lead">
+          <h2 class="display reveal" data-i18n="atelier.title">Not a parlour.<br />An <em class="gold-text">atelier.</em></h2>
+          <div class="atelier__photos">
+            <figure class="photo photo--ear reveal">
+              <div class="photo__frame">
+                <picture>
+                  <source srcset="assets/photo-ear.webp" type="image/webp" />
+                  <img src="assets/photo-ear.jpg" width="290" height="288" loading="lazy" alt="Close-up of an ear with a curated stack of sparkling studs and hoops along the helix and lobe" data-i18n-alt="a.photoEar" />
+                </picture>
+              </div>
+              <figcaption data-i18n="photo.ear">The curated ear</figcaption>
+            </figure>
+            <figure class="photo photo--face reveal">
+              <div class="photo__frame">
+                <picture>
+                  <source srcset="assets/photo-face.webp" type="image/webp" />
+                  <img src="assets/photo-face.jpg" width="300" height="336" loading="lazy" alt="Close-up of a septum ring and lip piercings in black and white" data-i18n-alt="a.photoFace" />
+                </picture>
+              </div>
+              <figcaption data-i18n="photo.face">Septum &amp; lip</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="atelier__body">
+          <p class="reveal" data-i18n="atelier.p1">At Armand, piercing is treated as a quiet art form, closer to fine jewelry than to fashion. We read the architecture of your anatomy, design a composition that is uniquely yours, and place each piece with surgical calm.</p>
+          <p class="reveal" data-i18n="atelier.p2">Our studio is a sanctuary: autoclave-sterilized tools, single-use needles, and a curated library of jewelry from the world's most respected makers.</p>
+          <div class="stats">
+            <div class="stat reveal"><strong data-count="12000">0</strong><span data-i18n="stat.placed">Piercings placed</span></div>
+            <div class="stat reveal"><strong data-count="340">0</strong><span data-i18n="stat.vault">Pieces in the vault</span></div>
+            <div class="stat reveal"><strong data-count="100" data-suffix="%">0</strong><span data-i18n="stat.sterile">Sterile, single-use</span></div>
+          </div>
+          <div class="atelier__cta reveal">
+            <a href="#book" class="btn btn--gold" data-i18n="atelier.cta">Book your consultation</a>
+            <a href="tel:+15793661728" class="atelier__phone"><span data-i18n="atelier.call">Or call</span> <strong>579 366-1728</strong></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PIERCING MAP ========== -->
+    <section class="section map" id="map">
+      <div class="section__index" data-i18n="map.index">02 — Placements</div>
+      <div class="map__grid">
+        <div class="map__intro">
+          <h2 class="display reveal" data-i18n="map.title">The art of <em class="gold-text">placement.</em></h2>
+          <p class="reveal" data-i18n="map.intro">Hover over (or tap) each point to discover the placements we specialize in. Together we'll curate a constellation that suits your ear.</p>
+          <div class="map__detail" id="mapDetail" aria-live="polite">
+            <span class="map__detail-tag" data-i18n="map.tag">Select a point</span>
+            <h3 id="mapName" data-i18n="map.name">The Curated Ear</h3>
+            <p id="mapDesc" data-i18n="map.desc">Every ear is shaped differently. Not every placement suits every anatomy, and that's where our expertise begins.</p>
+            <div class="map__meta"><span id="mapHeal" data-i18n="map.heal">Healing · varies</span><span id="mapPrice" data-i18n="map.price">From · consultation</span></div>
+          </div>
+        </div>
+
+        <div class="map__ear reveal">
+          <svg viewBox="0 0 320 440" class="ear" role="img" aria-label="Illustrated ear with piercing placements" data-i18n-aria-label="a.ear">
+            <g class="ear__lines" fill="none" stroke="url(#gold)" stroke-width="1.4" stroke-linecap="round">
+              <path d="M118 236 C 92 200 84 150 100 108 C 120 52 190 30 240 58 C 290 86 300 160 270 214 C 250 250 222 268 214 304 C 206 340 212 372 188 396 C 164 420 122 414 112 380 C 104 352 122 330 116 304" />
+              <path d="M126 96 C 160 62 220 62 248 100 C 270 132 262 180 236 214 C 220 236 206 250 200 276" />
+              <path d="M160 118 C 196 104 232 132 226 172 C 222 200 200 222 190 248 C 184 266 186 284 176 300" />
+              <path d="M150 150 C 176 144 196 158 200 172" />
+              <path d="M154 196 C 182 196 196 222 188 250 C 180 276 152 290 132 278" />
+              <path d="M118 236 C 104 244 104 268 118 276 C 126 280 132 278 134 272" />
+              <path d="M118 276 C 112 286 112 296 116 304" />
+              <path d="M140 330 C 150 346 170 352 186 344" opacity=".6"/>
+            </g>
+            <!-- Points -->
+            <g class="ear__points">
+              <g class="pt" data-name="Helix" data-desc="A delicate ring or stud on the outer upper cartilage. Timeless, versatile, and beautiful stacked in pairs." data-heal="6 – 9 months" data-cad="50" transform="translate(262 118)"><circle r="14" class="halo"/><circle r="5" class="dot"/></g>
+              <g class="pt" data-name="Forward Helix" data-desc="Placed on the front rim of the cartilage, just above the tragus. Stunning as a vertical trio of tiny gems." data-heal="6 – 9 months" data-cad="50" transform="translate(118 92)"><circle r="14" class="halo"/><circle r="5" class="dot"/></g>
+              <g class="pt" data-name="Rook" data-desc="Through the inner ridge of the upper ear. A sculptural, intimate placement for curved barbells." data-heal="9 – 12 months" data-cad="60" transform="translate(176 122)"><circle r="14" class="halo"/><circle r="5" class="dot"/></g>
+              <g class="pt" data-name="Flat" data-desc="The broad, smooth canvas of the upper ear. Ideal for statement clusters and ornate flat-back tops." data-heal="6 – 9 months" data-cad="50" transform="translate(222 150)"><circle r="14" class="halo"/><circle r="5" class="dot"/></g>
+              <g class="pt" data-name="Daith" data-desc="Through the innermost fold of cartilage. Best adorned with a seamless clicker or an ornate hinged ring." data-heal="9 – 12 months" data-cad="60" transform="translate(152 182)"><circle r="14" class="halo"/><circle r="5" class="dot"/></g>
+              <g class="pt" data-name="Conch" data-desc="Centered in the bowl of the ear. Wear a luminous stud, or an orbital ring that frames the ear." data-heal="6 – 12 months" data-cad="60" transform="translate(178 228)"><circle r="14" class="halo"/><circle r="5" class="dot"/></g>
+              <g class="pt" data-name="Tragus" data-desc="The small flap at the front of the ear. A single brilliant stone here catches every glance." data-heal="6 – 9 months" data-cad="60" transform="translate(108 256)"><circle r="14" class="halo"/><circle r="5" class="dot"/></g>
+              <g class="pt" data-name="Upper Lobe" data-desc="The softer second and third holes. The perfect place to begin building a curated story." data-heal="6 – 8 weeks" data-cad="50" transform="translate(186 352)"><circle r="14" class="halo"/><circle r="5" class="dot"/></g>
+              <g class="pt" data-name="Lobe" data-desc="The classic. We pierce with a needle, never a gun, for a cleaner channel and a gentler heal." data-heal="6 – 8 weeks" data-cad="50" transform="translate(150 382)"><circle r="14" class="halo"/><circle r="5" class="dot"/></g>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SERVICES (menu) ========== -->
+    <section class="section services" id="services">
+      <div class="section__index" data-i18n="svc.index">03 — Services</div>
+      <h2 class="display center reveal" data-i18n="svc.title">The <em class="gold-text">Menu</em></h2>
+      <p class="center subtle reveal" data-i18n="svc.note">Prices include the piercing service. Jewelry is selected separately from our vault. All prices are in Canadian dollars (CAD).</p>
+
+      <div class="menu">
+        <div class="menu__col reveal">
+          <h3 class="menu__heading" data-i18n="svc.ear"><span>I.</span> Ear</h3>
+          <ul>
+            <li><span class="menu__item" data-i18n="svc.lobe">Lobe</span><span class="menu__dots"></span><span class="menu__price" data-cad="50">$50</span></li>
+            <li><span class="menu__item">Helix</span><span class="menu__dots"></span><span class="menu__price" data-cad="50">$50</span></li>
+            <li><span class="menu__item">Flat</span><span class="menu__dots"></span><span class="menu__price" data-cad="50">$50</span></li>
+            <li><span class="menu__item">Rook</span><span class="menu__dots"></span><span class="menu__price" data-cad="60">$60</span></li>
+            <li><span class="menu__item">Conch</span><span class="menu__dots"></span><span class="menu__price" data-cad="60">$60</span></li>
+            <li><span class="menu__item">Tragus</span><span class="menu__dots"></span><span class="menu__price" data-cad="60">$60</span></li>
+            <li><span class="menu__item" data-i18n="svc.antitragus">Anti-Tragus</span><span class="menu__dots"></span><span class="menu__price" data-cad="60">$60</span></li>
+            <li><span class="menu__item">Daith</span><span class="menu__dots"></span><span class="menu__price" data-cad="60">$60</span></li>
+            <li><span class="menu__item">Snug</span><span class="menu__dots"></span><span class="menu__price" data-cad="60">$60</span></li>
+            <li><span class="menu__item" data-i18n="svc.industrial">Industrial</span><span class="menu__dots"></span><span class="menu__price" data-cad="70">$70</span></li>
+            <li><span class="menu__item">Surface Tragus</span><span class="menu__dots"></span><span class="menu__price" data-cad="70">$70</span></li>
+          </ul>
+        </div>
+        <div class="menu__col reveal">
+          <h3 class="menu__heading" data-i18n="svc.face"><span>II.</span> Face &amp; Body</h3>
+          <ul>
+            <li><span class="menu__item" data-i18n="svc.nostril">Nostril</span><span class="menu__dots"></span><span class="menu__price" data-cad="50">$50</span></li>
+            <li><span class="menu__item">Rhino</span><span class="menu__dots"></span><span class="menu__price" data-cad="60">$60</span></li>
+            <li><span class="menu__item">Septum</span><span class="menu__dots"></span><span class="menu__price" data-cad="60">$60</span></li>
+            <li><span class="menu__item">Bridge</span><span class="menu__dots"></span><span class="menu__price" data-cad="70">$70</span></li>
+            <li><span class="menu__item" data-i18n="svc.eyebrow">Eyebrow</span><span class="menu__dots"></span><span class="menu__price" data-cad="50">$50</span></li>
+            <li><span class="menu__item" data-i18n="svc.thirdeye">Third Eye</span><span class="menu__dots"></span><span class="menu__price" data-cad="70">$70</span></li>
+            <li><span class="menu__item" data-i18n="svc.facialsurface">Facial Surface</span><span class="menu__dots"></span><span class="menu__price" data-cad="70">$70</span></li>
+            <li><span class="menu__item" data-i18n="svc.navel">Navel</span><span class="menu__dots"></span><span class="menu__price" data-cad="60">$60</span></li>
+            <li><span class="menu__item" data-i18n="svc.nipple">Nipple</span><span class="menu__dots"></span><span class="menu__price" data-cad="60">$60</span></li>
+            <li><span class="menu__item">Sternum</span><span class="menu__dots"></span><span class="menu__price" data-cad="70">$70</span></li>
+          </ul>
+        </div>
+        <div class="menu__col reveal">
+          <h3 class="menu__heading" data-i18n="svc.mouth"><span>III.</span> Lips &amp; Mouth</h3>
+          <ul>
+            <li><span class="menu__item" data-i18n="svc.tongue">Tongue</span><span class="menu__dots"></span><span class="menu__price" data-cad="60">$60</span></li>
+            <li><span class="menu__item" data-i18n="svc.medusa">Medusa</span><span class="menu__dots"></span><span class="menu__price" data-cad="50">$50</span></li>
+            <li><span class="menu__item">Monroe</span><span class="menu__dots"></span><span class="menu__price" data-cad="50">$50</span></li>
+            <li><span class="menu__item">Madonna</span><span class="menu__dots"></span><span class="menu__price" data-cad="50">$50</span></li>
+            <li><span class="menu__item">Labret</span><span class="menu__dots"></span><span class="menu__price" data-cad="50">$50</span></li>
+            <li><span class="menu__item">Jestrum</span><span class="menu__dots"></span><span class="menu__price" data-cad="50">$50</span></li>
+            <li><span class="menu__item">Ashley</span><span class="menu__dots"></span><span class="menu__price" data-cad="60">$60</span></li>
+            <li><span class="menu__item" data-i18n="svc.snakebites">Snake Bites</span><span class="menu__dots"></span><span class="menu__price" data-cad="80">$80</span></li>
+            <li><span class="menu__item">Smiley</span><span class="menu__dots"></span><span class="menu__price" data-cad="40">$40</span></li>
+            <li><span class="menu__item">Angel</span><span class="menu__dots"></span><span class="menu__price" data-cad="50">$50</span></li>
+            <li><span class="menu__item">Angel Bites</span><span class="menu__dots"></span><span class="menu__price" data-cad="80">$80</span></li>
+            <li><span class="menu__item" data-i18n="svc.chin">Chin</span><span class="menu__dots"></span><span class="menu__price" data-cad="70">$70</span></li>
+          </ul>
+        </div>
+      </div>
+      <p class="center subtle menu__other reveal" data-i18n="svc.other">Other piercings available on request, at a negotiable price.</p>
+    </section>
+
+    <!-- ========== COLLECTION ========== -->
+    <section class="section collection" id="collection">
+      <div class="section__index" data-i18n="col.index">04 — The Vault</div>
+      <div class="collection__head">
+        <h2 class="display reveal" data-i18n="col.title">Jewelry worthy of <em class="gold-text">forever.</em></h2>
+        <p class="subtle reveal" data-i18n="col.note">Solid 14k and 18k gold, genuine stones, and ASTM F-136 titanium, all hand-selected and nickel-free. Prices in CAD.</p>
+      </div>
+
+      <div class="cards">
+        <article class="card reveal">
+          <div class="card__art">
+            <svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="54" fill="none" stroke="url(#gold)" stroke-width="10"/><circle cx="100" cy="100" r="54" fill="none" stroke="#fff6d6" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="40 400" stroke-dashoffset="-20"/></svg>
+          </div>
+          <div class="card__body"><span class="card__tag" data-i18n="card1.tag">18k Gold</span><h3 data-i18n="card1.name">The Eternal Hoop</h3><p data-i18n="card1.desc">Seamless and weightless, with a mirror polish.</p><span class="card__price" data-cad="180">$180</span></div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__art">
+            <svg viewBox="0 0 200 200">
+              <g transform="translate(100 100)">
+                <g fill="url(#gold)">
+                  <circle r="9" cx="0" cy="-34"/><circle r="9" cx="32" cy="-11"/><circle r="9" cx="20" cy="28"/><circle r="9" cx="-20" cy="28"/><circle r="9" cx="-32" cy="-11"/>
+                </g>
+                <circle r="24" fill="url(#gem)" stroke="url(#gold)" stroke-width="5"/>
+                <path d="M-10 -8 L0 -16 L10 -8" stroke="#fff" stroke-width="1.2" fill="none" opacity=".7"/>
+              </g>
+            </svg>
+          </div>
+          <div class="card__body"><span class="card__tag" data-i18n="card2.tag">14k Gold · White Topaz</span><h3 data-i18n="card2.name">Flora Cluster</h3><p data-i18n="card2.desc">A flat-back top for helix, flat or conch.</p><span class="card__price" data-cad="240">$240</span></div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__art">
+            <svg viewBox="0 0 200 200">
+              <path d="M60 70 A 50 50 0 1 0 140 70" fill="none" stroke="url(#gold)" stroke-width="8" stroke-linecap="round"/>
+              <g fill="url(#gem)" stroke="url(#gold)" stroke-width="2">
+                <circle cx="62" cy="118" r="7"/><circle cx="76" cy="136" r="7"/><circle cx="100" cy="144" r="8"/><circle cx="124" cy="136" r="7"/><circle cx="138" cy="118" r="7"/>
+              </g>
+            </svg>
+          </div>
+          <div class="card__body"><span class="card__tag" data-i18n="card3.tag">18k Gold · Diamond</span><h3 data-i18n="card3.name">Halo Clicker</h3><p data-i18n="card3.desc">Hinged daith ring set with five bright diamonds.</p><span class="card__price" data-cad="420">$420</span></div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__art">
+            <svg viewBox="0 0 200 200">
+              <rect x="40" y="96" width="120" height="8" rx="4" fill="url(#gold)"/>
+              <circle cx="40" cy="100" r="16" fill="url(#gold)"/>
+              <g transform="translate(160 100)"><polygon points="0,-22 19,-11 19,11 0,22 -19,11 -19,-11" fill="url(#gem)" stroke="url(#gold)" stroke-width="4"/></g>
+            </svg>
+          </div>
+          <div class="card__body"><span class="card__tag" data-i18n="card4.tag">Titanium · Gold PVD</span><h3 data-i18n="card4.name">Aurum Barbell</h3><p data-i18n="card4.desc">Industrial or rook, with a faceted terminal.</p><span class="card__price" data-cad="95">$95</span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== GALLERY ========== -->
+    <section class="section gallery" id="gallery">
+      <div class="section__index" data-i18n="gal.index">05 — Gallery</div>
+      <div class="gallery__head">
+        <h2 class="display reveal" data-i18n="gal.title">The <em class="gold-text">gallery.</em></h2>
+        <p class="subtle reveal" data-i18n="gal.note">A glimpse of the placements and jewelry we love. Select a photo to see it larger.</p>
+      </div>
+      <div class="carousel reveal" role="region" aria-roledescription="carousel" aria-label="Photo gallery" data-i18n-aria-label="a.gallery">
+        <div class="shots" id="shots" tabindex="0">
+          <figure class="shot">
+            <button type="button" class="shot__btn" data-index="0" data-full="assets/gallery/helix-tragus">
+              <picture>
+                <source srcset="assets/gallery/helix-tragus-thumb.webp" type="image/webp" />
+                <img src="assets/gallery/helix-tragus-thumb.jpg" width="600" height="800" draggable="false" alt="Close-up of a man's ear with a crystal stud in the upper helix and another in the tragus" data-i18n-alt="a.g1" />
+              </picture>
+              <span class="shot__zoom" aria-hidden="true">+</span>
+            </button>
+            <figcaption><span class="shot__num">01</span><span data-i18n="g.c1">Helix &amp; Tragus</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" class="shot__btn" data-index="1" data-full="assets/gallery/nostril">
+              <picture>
+                <source srcset="assets/gallery/nostril-thumb.webp" type="image/webp" />
+                <img src="assets/gallery/nostril-thumb.jpg" width="600" height="800" draggable="false" alt="Close-up of a woman's face with a delicate crystal nostril stud" data-i18n-alt="a.g2" />
+              </picture>
+              <span class="shot__zoom" aria-hidden="true">+</span>
+            </button>
+            <figcaption><span class="shot__num">02</span><span data-i18n="g.c2">Nostril</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" class="shot__btn" data-index="2" data-full="assets/gallery/navel">
+              <picture>
+                <source srcset="assets/gallery/navel-thumb.webp" type="image/webp" />
+                <img src="assets/gallery/navel-thumb.jpg" width="600" height="800" draggable="false" alt="Navel piercing with a crystal curved barbell and a starburst dangle charm" data-i18n-alt="a.g3" />
+              </picture>
+              <span class="shot__zoom" aria-hidden="true">+</span>
+            </button>
+            <figcaption><span class="shot__num">03</span><span data-i18n="g.c3">Navel</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" class="shot__btn" data-index="3" data-full="assets/gallery/curated-ear">
+              <picture>
+                <source srcset="assets/gallery/curated-ear-thumb.webp" type="image/webp" />
+                <img src="assets/gallery/curated-ear-thumb.jpg" width="600" height="800" draggable="false" alt="Ear styled with gold jewelry: a flower cluster and crystal bar on the upper cartilage, and stacked lobe studs and hoops" data-i18n-alt="a.g4" />
+              </picture>
+              <span class="shot__zoom" aria-hidden="true">+</span>
+            </button>
+            <figcaption><span class="shot__num">04</span><span data-i18n="g.c4">The curated ear</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" class="shot__btn" data-index="4" data-full="assets/gallery/ear-climber">
+              <picture>
+                <source srcset="assets/gallery/ear-climber-thumb.webp" type="image/webp" />
+                <img src="assets/gallery/ear-climber-thumb.jpg" width="600" height="800" loading="lazy" decoding="async" draggable="false" alt="Ear with a crystal climber along the lobe and a slim jeweled hoop" data-i18n-alt="a.g5" />
+              </picture>
+              <span class="shot__zoom" aria-hidden="true">+</span>
+            </button>
+            <figcaption><span class="shot__num">05</span><span data-i18n="g.c5">Lobe climber &amp; hoop</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" class="shot__btn" data-index="5" data-full="assets/gallery/tongue">
+              <picture>
+                <source srcset="assets/gallery/tongue-thumb.webp" type="image/webp" />
+                <img src="assets/gallery/tongue-thumb.jpg" width="600" height="800" loading="lazy" decoding="async" draggable="false" alt="Tongue piercing with a gold ball barbell" data-i18n-alt="a.g6" />
+              </picture>
+              <span class="shot__zoom" aria-hidden="true">+</span>
+            </button>
+            <figcaption><span class="shot__num">06</span><span data-i18n="g.c6">Tongue</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" class="shot__btn" data-index="6" data-full="assets/gallery/septum-labret">
+              <picture>
+                <source srcset="assets/gallery/septum-labret-thumb.webp" type="image/webp" />
+                <img src="assets/gallery/septum-labret-thumb.jpg" width="600" height="800" loading="lazy" decoding="async" draggable="false" alt="Smiling woman with a V-shaped septum ring and a labret stud" data-i18n-alt="a.g7" />
+              </picture>
+              <span class="shot__zoom" aria-hidden="true">+</span>
+            </button>
+            <figcaption><span class="shot__num">07</span><span data-i18n="g.c7">Septum &amp; Labret</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" class="shot__btn" data-index="7" data-full="assets/gallery/navel-heart">
+              <picture>
+                <source srcset="assets/gallery/navel-heart-thumb.webp" type="image/webp" />
+                <img src="assets/gallery/navel-heart-thumb.jpg" width="600" height="800" loading="lazy" decoding="async" draggable="false" alt="Navel piercing with a crystal heart charm" data-i18n-alt="a.g8" />
+              </picture>
+              <span class="shot__zoom" aria-hidden="true">+</span>
+            </button>
+            <figcaption><span class="shot__num">08</span><span data-i18n="g.c8">Navel</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" class="shot__btn" data-index="8" data-full="assets/gallery/helix-tragus-lobes">
+              <picture>
+                <source srcset="assets/gallery/helix-tragus-lobes-thumb.webp" type="image/webp" />
+                <img src="assets/gallery/helix-tragus-lobes-thumb.jpg" width="600" height="800" loading="lazy" decoding="async" draggable="false" alt="Ear with a crystal cluster on the helix, a tragus stud and two lobe studs" data-i18n-alt="a.g9" />
+              </picture>
+              <span class="shot__zoom" aria-hidden="true">+</span>
+            </button>
+            <figcaption><span class="shot__num">09</span><span data-i18n="g.c9">Helix, Tragus &amp; Lobes</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" class="shot__btn" data-index="9" data-full="assets/gallery/eyebrow">
+              <picture>
+                <source srcset="assets/gallery/eyebrow-thumb.webp" type="image/webp" />
+                <img src="assets/gallery/eyebrow-thumb.jpg" width="600" height="800" loading="lazy" decoding="async" draggable="false" alt="Eyebrow piercing with a crystal curved barbell" data-i18n-alt="a.g10" />
+              </picture>
+              <span class="shot__zoom" aria-hidden="true">+</span>
+            </button>
+            <figcaption><span class="shot__num">10</span><span data-i18n="g.c10">Eyebrow</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" class="shot__btn" data-index="10" data-full="assets/gallery/nostril-hoop">
+              <picture>
+                <source srcset="assets/gallery/nostril-hoop-thumb.webp" type="image/webp" />
+                <img src="assets/gallery/nostril-hoop-thumb.jpg" width="600" height="800" loading="lazy" decoding="async" draggable="false" alt="Nostril piercing with a fine gold hoop" data-i18n-alt="a.g11" />
+              </picture>
+              <span class="shot__zoom" aria-hidden="true">+</span>
+            </button>
+            <figcaption><span class="shot__num">11</span><span data-i18n="g.c11">Nostril</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" class="shot__btn" data-index="11" data-full="assets/gallery/helix-stack">
+              <picture>
+                <source srcset="assets/gallery/helix-stack-thumb.webp" type="image/webp" />
+                <img src="assets/gallery/helix-stack-thumb.jpg" width="600" height="800" loading="lazy" decoding="async" draggable="false" alt="Ear with a helix stud, a flower lobe stud and stacked gold hoops" data-i18n-alt="a.g12" />
+              </picture>
+              <span class="shot__zoom" aria-hidden="true">+</span>
+            </button>
+            <figcaption><span class="shot__num">12</span><span data-i18n="g.c12">Helix &amp; Lobe stack</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" class="shot__btn" data-index="12" data-full="assets/gallery/tongue-pink">
+              <picture>
+                <source srcset="assets/gallery/tongue-pink-thumb.webp" type="image/webp" />
+                <img src="assets/gallery/tongue-pink-thumb.jpg" width="600" height="800" loading="lazy" decoding="async" draggable="false" alt="Tongue piercing with a bright pink ball" data-i18n-alt="a.g13" />
+              </picture>
+              <span class="shot__zoom" aria-hidden="true">+</span>
+            </button>
+            <figcaption><span class="shot__num">13</span><span data-i18n="g.c13">Tongue</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" class="shot__btn" data-index="13" data-full="assets/gallery/nostril-labret">
+              <picture>
+                <source srcset="assets/gallery/nostril-labret-thumb.webp" type="image/webp" />
+                <img src="assets/gallery/nostril-labret-thumb.jpg" width="600" height="800" loading="lazy" decoding="async" draggable="false" alt="Woman with a gold nostril hoop and a labret stud" data-i18n-alt="a.g14" />
+              </picture>
+              <span class="shot__zoom" aria-hidden="true">+</span>
+            </button>
+            <figcaption><span class="shot__num">14</span><span data-i18n="g.c14">Nostril &amp; Labret</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" class="shot__btn" data-index="14" data-full="assets/gallery/conch">
+              <picture>
+                <source srcset="assets/gallery/conch-thumb.webp" type="image/webp" />
+                <img src="assets/gallery/conch-thumb.jpg" width="600" height="800" loading="lazy" decoding="async" draggable="false" alt="Conch piercing with a curved crystal bar" data-i18n-alt="a.g15" />
+              </picture>
+              <span class="shot__zoom" aria-hidden="true">+</span>
+            </button>
+            <figcaption><span class="shot__num">15</span><span data-i18n="g.c15">Conch</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" class="shot__btn" data-index="15" data-full="assets/gallery/surface">
+              <picture>
+                <source srcset="assets/gallery/surface-thumb.webp" type="image/webp" />
+                <img src="assets/gallery/surface-thumb.jpg" width="600" height="800" loading="lazy" decoding="async" draggable="false" alt="Two surface piercings on the lower abdomen" data-i18n-alt="a.g16" />
+              </picture>
+              <span class="shot__zoom" aria-hidden="true">+</span>
+            </button>
+            <figcaption><span class="shot__num">16</span><span data-i18n="g.c16">Surface piercing</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" class="shot__btn" data-index="16" data-full="assets/gallery/curated-ear-2">
+              <picture>
+                <source srcset="assets/gallery/curated-ear-2-thumb.webp" type="image/webp" />
+                <img src="assets/gallery/curated-ear-2-thumb.jpg" width="600" height="800" loading="lazy" decoding="async" draggable="false" alt="Ear with a butterfly helix, flat and lobe studs and a small hoop" data-i18n-alt="a.g17" />
+              </picture>
+              <span class="shot__zoom" aria-hidden="true">+</span>
+            </button>
+            <figcaption><span class="shot__num">17</span><span data-i18n="g.c17">The curated ear</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" class="shot__btn" data-index="17" data-full="assets/gallery/navel-2">
+              <picture>
+                <source srcset="assets/gallery/navel-2-thumb.webp" type="image/webp" />
+                <img src="assets/gallery/navel-2-thumb.jpg" width="600" height="800" loading="lazy" decoding="async" draggable="false" alt="Navel piercing with a crystal barbell" data-i18n-alt="a.g18" />
+              </picture>
+              <span class="shot__zoom" aria-hidden="true">+</span>
+            </button>
+            <figcaption><span class="shot__num">18</span><span data-i18n="g.c18">Navel</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" class="shot__btn" data-index="18" data-full="assets/gallery/lobe">
+              <picture>
+                <source srcset="assets/gallery/lobe-thumb.webp" type="image/webp" />
+                <img src="assets/gallery/lobe-thumb.jpg" width="600" height="800" loading="lazy" decoding="async" draggable="false" alt="Lobe piercing with a black jeweled stud" data-i18n-alt="a.g19" />
+              </picture>
+              <span class="shot__zoom" aria-hidden="true">+</span>
+            </button>
+            <figcaption><span class="shot__num">19</span><span data-i18n="g.c19">Lobe</span></figcaption>
+          </figure>
+          <figure class="shot">
+            <button type="button" class="shot__btn" data-index="19" data-full="assets/gallery/studio">
+              <picture>
+                <source srcset="assets/gallery/studio-thumb.webp" type="image/webp" />
+                <img src="assets/gallery/studio-thumb.jpg" width="600" height="800" loading="lazy" decoding="async" draggable="false" alt="The clean, bright piercing room with its treatment chair" data-i18n-alt="a.g20" />
+              </picture>
+              <span class="shot__zoom" aria-hidden="true">+</span>
+            </button>
+            <figcaption><span class="shot__num">20</span><span data-i18n="g.c20">The studio</span></figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="carousel__bar reveal">
+        <p class="carousel__count" aria-live="polite"><span id="galCur">01</span><span class="carousel__sep">/</span><span id="galTot">20</span></p>
+        <div class="carousel__progress" id="galProgress"><span></span></div>
+        <p class="carousel__hint" data-i18n="gal.hint">Drag or swipe to explore</p>
+        <div class="carousel__nav">
+          <button type="button" class="carousel__btn" id="galPrev" aria-label="Previous photo" data-i18n-aria-label="a.lbPrev">←</button>
+          <button type="button" class="carousel__btn" id="galNext" aria-label="Next photo" data-i18n-aria-label="a.lbNext">→</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROCESS ========== -->
+    <section class="section process">
+      <div class="section__index" data-i18n="proc.index">06 — The Ritual</div>
+      <h2 class="display center reveal" data-i18n="proc.title">Your visit, <em class="gold-text">step by step.</em></h2>
+      <ol class="steps">
+        <li class="step reveal"><span class="step__num">I</span><h3 data-i18n="proc.1">Consult</h3><p data-i18n="proc.1d">We study your anatomy, lifestyle and aesthetic to design the right placement.</p></li>
+        <li class="step reveal"><span class="step__num">II</span><h3 data-i18n="proc.2">Curate</h3><p data-i18n="proc.2d">Choose your piece from the vault, fitted precisely to your measurements.</p></li>
+        <li class="step reveal"><span class="step__num">III</span><h3 data-i18n="proc.3">Pierce</h3><p data-i18n="proc.3d">A single, swift motion with a sterile needle, in a calm and private suite.</p></li>
+        <li class="step reveal"><span class="step__num">IV</span><h3 data-i18n="proc.4">Heal</h3><p data-i18n="proc.4d">Complimentary check-ups and downsizing guidance until you're fully healed.</p></li>
+      </ol>
+    </section>
+
+    <!-- ========== TESTIMONIALS ========== -->
+    <section class="section quotes">
+      <div class="quotes__wrap reveal">
+        <span class="quotes__mark">“</span>
+        <!-- SAMPLE testimonials: replace with real client reviews before launch -->
+        <div class="quotes__slider" id="quotes">
+          <blockquote class="quote is-active">
+            <p data-i18n="q1">The most serene piercing experience I've ever had. My ear finally feels like a composition, not a collection.</p>
+            <cite data-i18n="q1c">— Client, Helix &amp; Conch</cite>
+          </blockquote>
+          <blockquote class="quote">
+            <p data-i18n="q2">They talked me out of a placement that didn't suit my anatomy, then designed something far more beautiful.</p>
+            <cite data-i18n="q2c">— Client, The Constellation</cite>
+          </blockquote>
+          <blockquote class="quote">
+            <p data-i18n="q3">Spotless studio, solid gold jewelry, and a piercer with the hands of a surgeon. Worth every cent.</p>
+            <cite data-i18n="q3c">— Client, Daith</cite>
+          </blockquote>
+        </div>
+        <div class="quotes__dots" id="quoteDots"></div>
+      </div>
+    </section>
+
+    <!-- ========== AFTERCARE / FAQ ========== -->
+    <section class="section aftercare" id="aftercare">
+      <div class="section__index" data-i18n="faq.index">07 — Aftercare</div>
+      <div class="aftercare__grid">
+        <div class="aftercare__lead">
+          <h2 class="display reveal" data-i18n="faq.title">Questions, <em class="gold-text">answered.</em></h2>
+          <aside class="help reveal">
+            <picture><source srcset="assets/logo-sm.webp" type="image/webp" /><img src="assets/logo-sm.png" alt="" width="96" height="64" loading="lazy" class="help__logo" /></picture>
+            <p class="help__title" data-i18n="help.title">Questions while healing?</p>
+            <p class="help__text" data-i18n="help.text">Text us anytime. We’re with you from your first piercing to your final downsize.</p>
+            <a class="btn btn--ghost btn--sm" href="sms:+15793661728" data-i18n="help.cta">Text 579 366-1728</a>
+          </aside>
+        </div>
+        <div class="faq">
+          <details class="reveal" open>
+            <summary data-i18n="faq.1q">Do you use piercing guns?<span></span></summary>
+            <p data-i18n="faq.1a">Never. We pierce exclusively with single-use, hollow sterile needles. They cause less trauma to the tissue, so healing is cleaner and faster.</p>
+          </details>
+          <details class="reveal">
+            <summary data-i18n="faq.2q">How do I care for a new piercing?<span></span></summary>
+            <p data-i18n="faq.2a">Rinse twice daily with sterile saline, pat dry with clean gauze, and avoid touching, twisting or sleeping on it. We'll send you home with a printed aftercare guide.</p>
+          </details>
+          <details class="reveal">
+            <summary data-i18n="faq.3q">What jewelry materials do you carry?<span></span></summary>
+            <p data-i18n="faq.3a">Only implant-grade ASTM F-136 titanium, solid 14k/18k nickel-free gold, and genuine or lab-grown stones. No plated or mystery metals, ever.</p>
+          </details>
+          <details class="reveal">
+            <summary data-i18n="faq.4q">What's the minimum age?<span></span></summary>
+            <p data-i18n="faq.4a">Lobes from age 12 with a parent or guardian present and valid ID. Most other placements require clients to be 18 or older.</p>
+          </details>
+          <details class="reveal">
+            <summary data-i18n="faq.5q">Can I walk in?<span></span></summary>
+            <p data-i18n="faq.5a">We work primarily by appointment to keep every visit private and unhurried, but we welcome walk-ins whenever the calendar allows.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== BOOKING ========== -->
+    <section class="section book" id="book">
+      <div class="book__frame reveal">
+        <div class="book__corner tl"></div><div class="book__corner tr"></div><div class="book__corner bl"></div><div class="book__corner br"></div>
+        <div class="book__copy">
+          <p class="eyebrow" data-i18n="book.eyebrow">By Appointment</p>
+          <h2 class="display" data-i18n="book.title">Reserve your <em class="gold-text">moment.</em></h2>
+          <p class="subtle" data-i18n="book.note">Tell us what you're dreaming of. We'll reply within one business day to confirm your visit.</p>
+          <ul class="book__info">
+            <li><span>Studio</span><a href="https://www.google.com/maps/search/?api=1&amp;query=1582+rue+Royale+Trois-Rivi%C3%A8res+QC" target="_blank" rel="noopener" class="book__link">1582, rue Royale<br />Trois-Rivières (Québec)</a></li>
+            <li data-i18n="book.hours"><span>Hours</span><div class="hours"><p><b>Mon – Wed</b><i>9:30 AM – 7 PM</i></p><p><b>Thu – Sat</b><i>9:30 AM – 7:30 PM</i></p><p><b>Sun</b><i>11 AM – 6 PM</i></p></div></li>
+            <li><span data-i18n="book.phone">Phone</span><a href="tel:+15793661728" class="book__link">579 366-1728</a></li>
+          </ul>
+        </div>
+        <form class="book__form" id="bookForm" novalidate>
+          <div class="field"><input id="f-name" name="name" type="text" placeholder=" " autocomplete="name" required /><label for="f-name" data-i18n="form.name">Your name</label></div>
+          <div class="field"><input id="f-email" name="email" type="email" placeholder=" " autocomplete="email" /><label for="f-email" data-i18n="form.email">Email (optional)</label></div>
+          <div class="field field--select">
+            <select id="f-service" name="service" required>
+              <option value="" disabled selected hidden></option>
+              <option data-i18n="form.opt1">Ear piercing</option>
+              <option data-i18n="form.opt2">Face &amp; body piercing</option>
+              <option data-i18n="form.opt3">Ear styling consultation</option>
+              <option data-i18n="form.opt4">Jewelry upgrade</option>
+            </select>
+            <label for="f-service" data-i18n="form.service">Service of interest</label>
+          </div>
+          <div class="field"><input id="f-date" name="date" type="date" placeholder=" " /><label for="f-date" class="is-fixed" data-i18n="form.date">Preferred date</label></div>
+          <div class="field field--full"><textarea id="f-notes" name="notes" rows="3" placeholder=" "></textarea><label for="f-notes" data-i18n="form.notes">Anything we should know?</label></div>
+          <button type="submit" class="btn btn--gold field--full" data-i18n="form.submit">Request Appointment</button>
+          <p class="book__via field--full" data-i18n="form.via">Requests are sent by text message to <strong>579 366-1728</strong>.</p>
+          <p class="book__msg" id="bookMsg" role="status"></p>
+          <div class="book__sent field--full" id="bookSent" role="status" hidden>
+            <p class="book__sent-title" id="sentTitle"></p>
+            <p class="book__sent-text" id="sentText"></p>
+            <pre class="book__sent-preview" id="sentPreview"></pre>
+            <div class="book__sent-actions">
+              <a class="btn btn--gold btn--sm" id="sentSms" href="sms:+15793661728"></a>
+              <a class="btn btn--ghost btn--sm" id="sentCall" href="tel:+15793661728"></a>
+              <button type="button" class="btn btn--ghost btn--sm" id="sentCopy"></button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer__crest">
+      <picture>
+        <source srcset="assets/logo.webp" type="image/webp" />
+        <img src="assets/logo.jpg" width="1536" height="1024" loading="lazy" alt="Armand Piercing — L’Art du Piercing. Style, Précision, Élégance" />
+      </picture>
+    </div>
+    <address class="footer__contact">
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=1582+rue+Royale+Trois-Rivi%C3%A8res+QC" target="_blank" rel="noopener">1582, rue Royale, Trois-Rivières (Québec)</a>
+      <i aria-hidden="true">✦</i>
+      <a href="tel:+15793661728">579 366-1728</a>
+    </address>
+    <div class="footer__row">
+      <p>© <span id="year"></span> Armand Piercing. <span data-i18n="foot.rights">All rights reserved.</span></p>
+      <nav class="footer__social">
+        <a href="https://www.instagram.com/armandpiercing" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+        <a href="https://www.tiktok.com/@armandpiercing" target="_blank" rel="noopener" aria-label="TikTok">TikTok</a>
+        <a href="#" aria-label="Facebook">Facebook</a>
+      </nav>
+      <a href="#top" class="link-arrow" data-i18n="foot.top">Back to top <span>↑</span></a>
+    </div>
+  </footer>
+
+  <!-- ========== LIGHTBOX ========== -->
+  <dialog class="lightbox" id="lightbox">
+    <figure class="lightbox__fig">
+      <picture>
+        <source id="lbSource" type="image/webp" />
+        <img id="lbImg" alt="" />
+      </picture>
+      <figcaption><span id="lbNum"></span><span id="lbCap"></span></figcaption>
+    </figure>
+    <button type="button" class="lightbox__btn lightbox__close" id="lbClose" aria-label="Close" data-i18n-aria-label="a.lbClose">×</button>
+    <button type="button" class="lightbox__btn lightbox__prev" id="lbPrev" aria-label="Previous photo" data-i18n-aria-label="a.lbPrev">←</button>
+    <button type="button" class="lightbox__btn lightbox__next" id="lbNext" aria-label="Next photo" data-i18n-aria-label="a.lbNext">→</button>
+  </dialog>
+
+  <script src="i18n.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

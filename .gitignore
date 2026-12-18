@@ -1,0 +1,5 @@
+# Original photos (resized copies live in assets/)
+WhatsApp Image *.jpeg
+__pycache__/
+.DS_Store
+.vercel
