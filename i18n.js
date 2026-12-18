@@ -40,8 +40,8 @@ window.I18N = {
     "fr": "l’<em class=\"gold-text\">art.</em>"
   },
   "hero.lead": {
-    "en": "A private piercing atelier where precision meets ornament. Every placement is studied, every piece is stainless steel or implant-grade titanium, and every visit is unhurried.",
-    "fr": "Un atelier de piercing privé où la précision rencontre l’ornement. Chaque emplacement est étudié, chaque bijou est en acier inoxydable ou en titane implantable, et chaque visite prend le temps qu’il faut."
+    "en": "A piercing atelier where precision meets ornament. Every placement is studied, every piece is stainless steel or implant-grade titanium, and every visit is unhurried.",
+    "fr": "Un atelier de piercing où la précision rencontre l’ornement. Chaque emplacement est étudié, chaque bijou est en acier inoxydable ou en titane implantable, et chaque visite prend le temps qu’il faut."
   },
   "hero.cta": {
     "en": "Reserve Your Appointment",
@@ -71,9 +71,13 @@ window.I18N = {
     "en": "Curated Ear Styling",
     "fr": "Composition d’oreille sur mesure"
   },
-  "mq.private": {
-    "en": "Private Appointments",
-    "fr": "Rendez-vous privés"
+  "mq.walkin": {
+    "en": "Walk-ins Welcome",
+    "fr": "Avec ou sans rendez-vous"
+  },
+  "book.walkin": {
+    "en": "<span>Walk-ins</span><p>Welcome during opening hours, no appointment needed.</p>",
+    "fr": "<span>Sans rendez-vous</span><p>Bienvenue pendant les heures d’ouverture, sans réservation.</p>"
   },
   "atelier.index": {
     "en": "01 — The Atelier",
@@ -304,8 +308,8 @@ window.I18N = {
     "fr": "Percer"
   },
   "proc.3d": {
-    "en": "A single, swift motion with a sterile needle, in a calm and private suite.",
-    "fr": "Un geste unique et rapide avec une aiguille stérile, dans un salon calme et privé."
+    "en": "A single, swift motion with a sterile needle, in a calm, welcoming space.",
+    "fr": "Un geste unique et rapide avec une aiguille stérile, dans un espace calme et accueillant."
   },
   "proc.4": {
     "en": "Heal",
@@ -380,16 +384,16 @@ window.I18N = {
     "fr": "Lobes dès 12 ans, en présence d’un parent ou tuteur muni d’une pièce d’identité valide. La plupart des autres emplacements sont réservés aux 18 ans et plus."
   },
   "faq.5q": {
-    "en": "Can I walk in?<span></span>",
-    "fr": "Puis-je venir sans rendez-vous ?<span></span>"
+    "en": "Do you accept walk-ins?<span></span>",
+    "fr": "Acceptez-vous les clients sans rendez-vous ?<span></span>"
   },
   "faq.5a": {
-    "en": "We work primarily by appointment to keep every visit private and unhurried, but we welcome walk-ins whenever the calendar allows.",
-    "fr": "Nous travaillons principalement sur rendez-vous pour que chaque visite reste privée et sereine, mais nous accueillons les visites spontanées dès que l’agenda le permet."
+    "en": "Yes! Walk-ins are welcome during opening hours, no appointment needed. Booking ahead simply guarantees your spot at the time that suits you.",
+    "fr": "Oui ! Les clients sans rendez-vous sont les bienvenus pendant les heures d’ouverture. Réserver à l’avance vous garantit simplement une place à l’heure qui vous convient."
   },
   "book.eyebrow": {
-    "en": "By Appointment",
-    "fr": "Sur rendez-vous"
+    "en": "By Appointment or Walk-in",
+    "fr": "Sur rendez-vous ou sans rendez-vous"
   },
   "book.title": {
     "en": "Reserve your <em class=\"gold-text\">moment.</em>",
