@@ -232,8 +232,8 @@ window.I18N = {
     "fr": "Acier inoxydable, pierres véritables et titane ASTM F-136, tous sélectionnés à la main. Prix en dollars canadiens."
   },
   "card1.tag": {
-    "en": "18k Gold",
-    "fr": "Or 18k"
+    "en": "Stainless Steel",
+    "fr": "Acier inoxydable"
   },
   "card1.name": {
     "en": "The Eternal Hoop",
@@ -244,8 +244,8 @@ window.I18N = {
     "fr": "Sans soudure, d’une légèreté absolue, au poli miroir."
   },
   "card2.tag": {
-    "en": "14k Gold · White Topaz",
-    "fr": "Or 14k · Topaze blanche"
+    "en": "Stainless Steel · Crystal",
+    "fr": "Acier inoxydable · Cristal"
   },
   "card2.name": {
     "en": "Flora Cluster",
@@ -256,16 +256,16 @@ window.I18N = {
     "fr": "Un embout à dos plat pour hélix, flat ou conque."
   },
   "card3.tag": {
-    "en": "18k Gold · Diamond",
-    "fr": "Or 18k · Diamant"
+    "en": "Stainless Steel · Crystal",
+    "fr": "Acier inoxydable · Cristal"
   },
   "card3.name": {
     "en": "Halo Clicker",
     "fr": "Clicker Halo"
   },
   "card3.desc": {
-    "en": "Hinged daith ring set with five bright diamonds.",
-    "fr": "Anneau de daith à charnière serti de cinq diamants éclatants."
+    "en": "Hinged daith ring set with five bright crystals.",
+    "fr": "Anneau de daith à charnière serti de cinq cristaux éclatants."
   },
   "card4.tag": {
     "en": "Titanium · Gold PVD",
@@ -321,7 +321,7 @@ window.I18N = {
   },
   "q1": {
     "en": "The most serene piercing experience I've ever had. My ear finally feels like a composition, not a collection.",
-    "fr": "L’expérience de piercing la plus sereine que j’aie jamais vécue. Mon oreille ressemble enfin à une composition, pas à une collection."
+    "fr": "L’expérience de piercing la plus sereine que j’ai jamais vécue. Mon oreille ressemble enfin à une composition, pas à une collection."
   },
   "q1c": {
     "en": "— Client, Helix &amp; Conch",
@@ -606,7 +606,7 @@ window.I18N = {
       "fr": "Piercing au nombril avec une barre courbée en cristal et un pendentif en étoile"
     },
     "a.g4": {
-      "en": "Ear styled with gold jewelry: a flower cluster and crystal bar on the upper cartilage, and stacked lobe studs and hoops",
+      "en": "Ear styled with gold-tone jewelry: a flower cluster and crystal bar on the upper cartilage, and stacked lobe studs and hoops",
       "fr": "Oreille ornée de bijoux dorés : un cluster fleuri et une barre en cristal sur le cartilage supérieur, et plusieurs puces et anneaux aux lobes"
     },
     "a.g5": {
@@ -614,7 +614,7 @@ window.I18N = {
       "fr": "Oreille avec un climber en cristal le long du lobe et un fin anneau serti"
     },
     "a.g6": {
-      "en": "Tongue piercing with a gold ball barbell",
+      "en": "Tongue piercing with a gold-tone ball barbell",
       "fr": "Piercing à la langue avec une barre à bille dorée"
     },
     "a.g7": {
@@ -634,11 +634,11 @@ window.I18N = {
       "fr": "Piercing au sourcil avec une barre courbée en cristal"
     },
     "a.g11": {
-      "en": "Nostril piercing with a fine gold hoop",
+      "en": "Nostril piercing with a fine gold-tone hoop",
       "fr": "Piercing à la narine avec un fin anneau doré"
     },
     "a.g12": {
-      "en": "Ear with a helix stud, a flower lobe stud and stacked gold hoops",
+      "en": "Ear with a helix stud, a flower lobe stud and stacked gold-tone hoops",
       "fr": "Oreille avec une puce à l’hélix, une puce fleur au lobe et des anneaux dorés superposés"
     },
     "a.g13": {
@@ -646,7 +646,7 @@ window.I18N = {
       "fr": "Piercing à la langue avec une bille rose vif"
     },
     "a.g14": {
-      "en": "Woman with a gold nostril hoop and a labret stud",
+      "en": "Woman with a gold-tone nostril hoop and a labret stud",
       "fr": "Femme avec un anneau doré à la narine et une puce labret"
     },
     "a.g15": {
