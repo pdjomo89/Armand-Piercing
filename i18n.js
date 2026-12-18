@@ -484,8 +484,8 @@ window.I18N = {
     "fr": "Conch"
   },
   "g.c16": {
-    "en": "Surface piercing",
-    "fr": "Piercing de surface"
+    "en": "Dermal",
+    "fr": "Dermal"
   },
   "g.c17": {
     "en": "The curated ear",
@@ -654,8 +654,8 @@ window.I18N = {
       "fr": "Piercing conch avec une barre courbée en cristal"
     },
     "a.g16": {
-      "en": "Two surface piercings on the lower abdomen",
-      "fr": "Deux piercings de surface sur le bas du ventre"
+      "en": "Two dermal piercings on the lower abdomen",
+      "fr": "Deux piercings de type dermal sur le bas du ventre"
     },
     "a.g17": {
       "en": "Ear with a butterfly helix, flat and lobe studs and a small hoop",
