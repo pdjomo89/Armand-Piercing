@@ -40,8 +40,8 @@ window.I18N = {
     "fr": "l’<em class=\"gold-text\">art.</em>"
   },
   "hero.lead": {
-    "en": "A private piercing atelier where precision meets ornament. Every placement is studied, every piece is solid gold or implant-grade titanium, and every visit is unhurried.",
-    "fr": "Un atelier de piercing privé où la précision rencontre l’ornement. Chaque emplacement est étudié, chaque bijou est en or massif ou en titane implantable, et chaque visite prend le temps qu’il faut."
+    "en": "A private piercing atelier where precision meets ornament. Every placement is studied, every piece is stainless steel or implant-grade titanium, and every visit is unhurried.",
+    "fr": "Un atelier de piercing privé où la précision rencontre l’ornement. Chaque emplacement est étudié, chaque bijou est en acier inoxydable ou en titane implantable, et chaque visite prend le temps qu’il faut."
   },
   "hero.cta": {
     "en": "Reserve Your Appointment",
@@ -60,8 +60,8 @@ window.I18N = {
     "fr": "Titane implantable"
   },
   "mq.gold": {
-    "en": "Solid 14k &amp; 18k Gold",
-    "fr": "Or massif 14k &amp; 18k"
+    "en": "Stainless Steel",
+    "fr": "Acier inoxydable"
   },
   "mq.needles": {
     "en": "Single-Use Sterile Needles",
@@ -224,8 +224,8 @@ window.I18N = {
     "fr": "Des bijoux faits pour <em class=\"gold-text\">toujours.</em>"
   },
   "col.note": {
-    "en": "Solid 14k and 18k gold, genuine stones, and ASTM F-136 titanium, all hand-selected and nickel-free. Prices in CAD.",
-    "fr": "Or massif 14k et 18k, pierres véritables et titane ASTM F-136, tous sélectionnés à la main et sans nickel. Prix en dollars canadiens."
+    "en": "Stainless steel, genuine stones, and ASTM F-136 titanium, all hand-selected. Prices in CAD.",
+    "fr": "Acier inoxydable, pierres véritables et titane ASTM F-136, tous sélectionnés à la main. Prix en dollars canadiens."
   },
   "card1.tag": {
     "en": "18k Gold",
@@ -332,8 +332,8 @@ window.I18N = {
     "fr": "— Avis client, La Constellation"
   },
   "q3": {
-    "en": "Spotless studio, solid gold jewelry, and a piercer with the hands of a surgeon. Worth every cent.",
-    "fr": "Studio impeccable, bijoux en or massif et un perceur aux mains de chirurgien. Chaque centime en vaut la peine."
+    "en": "Spotless studio, stainless steel jewelry, and a piercer with the hands of a surgeon. Worth every cent.",
+    "fr": "Studio impeccable, bijoux en acier inoxydable et un perceur aux mains de chirurgien. Chaque centime en vaut la peine."
   },
   "q3c": {
     "en": "— Client, Daith",
@@ -368,8 +368,8 @@ window.I18N = {
     "fr": "Quels matériaux proposez-vous ?<span></span>"
   },
   "faq.3a": {
-    "en": "Only implant-grade ASTM F-136 titanium, solid 14k/18k nickel-free gold, and genuine or lab-grown stones. No plated or mystery metals, ever.",
-    "fr": "Uniquement du titane implantable ASTM F-136, de l’or massif 14k/18k sans nickel, et des pierres véritables ou de laboratoire. Jamais de métaux plaqués ou d’origine douteuse."
+    "en": "Only implant-grade ASTM F-136 titanium, stainless steel, and genuine or lab-grown stones. No plated or mystery metals, ever.",
+    "fr": "Uniquement du titane implantable ASTM F-136, de l’acier inoxydable et des pierres véritables ou de laboratoire. Jamais de métaux plaqués ou d’origine douteuse."
   },
   "faq.4q": {
     "en": "What's the minimum age?<span></span>",
@@ -748,7 +748,7 @@ window.I18N = {
   ui: {
   "en": {
     "title": "Armand Piercing — Atelier of Fine Body Jewelry",
-    "metaDesc": "Armand Piercing — a luxury piercing atelier. Implant-grade titanium, solid gold jewelry, and precise, sterile needle piercing.",
+    "metaDesc": "Armand Piercing — a luxury piercing atelier. Implant-grade titanium, stainless steel jewelry, and precise, sterile needle piercing.",
     "placement": "Placement",
     "healing": "Healing",
     "from": "From",
@@ -776,7 +776,7 @@ window.I18N = {
   },
   "fr": {
     "title": "Armand Piercing — L’Art du Piercing",
-    "metaDesc": "Armand Piercing — un atelier de piercing haut de gamme. Titane implantable, bijoux en or massif et perçage stérile à l’aiguille, précis et soigné.",
+    "metaDesc": "Armand Piercing — un atelier de piercing haut de gamme. Titane implantable, bijoux en acier inoxydable et perçage stérile à l’aiguille, précis et soigné.",
     "placement": "Emplacement",
     "healing": "Cicatrisation",
     "from": "À partir de",
