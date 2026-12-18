@@ -503,6 +503,26 @@ window.I18N = {
     "en": "The studio",
     "fr": "Le studio"
   },
+  "g.c21": {
+    "en": "Charm barbells",
+    "fr": "Barres à breloques"
+  },
+  "g.c22": {
+    "en": "The jewelry case",
+    "fr": "La vitrine"
+  },
+  "g.c23": {
+    "en": "Rings &amp; hoops",
+    "fr": "Anneaux"
+  },
+  "g.c24": {
+    "en": "Jeweled navel bars",
+    "fr": "Bijoux de nombril"
+  },
+  "g.c25": {
+    "en": "Floral &amp; gemstone pieces",
+    "fr": "Bijoux fleuris &amp; colorés"
+  },
   "atelier.cta": {
     "en": "Book your consultation",
     "fr": "Réservez votre consultation"
@@ -672,6 +692,26 @@ window.I18N = {
     "a.g20": {
       "en": "The clean, bright piercing room with its treatment chair",
       "fr": "La salle de piercing, propre et lumineuse, avec son fauteuil de soins"
+    },
+    "a.g21": {
+      "en": "Display case of curved barbells with charms and colored stones",
+      "fr": "Vitrine de barres courbées ornées de breloques et de pierres colorées"
+    },
+    "a.g22": {
+      "en": "Clear display case filled with studs, rings and barbells in silver and gold tones",
+      "fr": "Vitrine transparente remplie de puces, d’anneaux et de barres aux tons argent et or"
+    },
+    "a.g23": {
+      "en": "Rows of silver-tone and gold-tone rings and hoops in a display case",
+      "fr": "Rangées d’anneaux argentés et dorés dans une vitrine"
+    },
+    "a.g24": {
+      "en": "Shelf of jeweled navel barbells and dangle pieces in many colors",
+      "fr": "Étagère de barres de nombril serties et de pendentifs de toutes les couleurs"
+    },
+    "a.g25": {
+      "en": "Display of floral and colored gemstone navel jewelry",
+      "fr": "Vitrine de bijoux de nombril fleuris et sertis de pierres colorées"
     },
     "a.lbClose": {
       "en": "Close",
